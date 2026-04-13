@@ -1,0 +1,16 @@
+.m2/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+Design/bistu-agent-bench-main/node_modules/
+Design/bistu-agent-bench-main/dist/
+Design/bistu-agent-bench-main/.vite/
+
+.DS_Store
+Thumbs.db
+~$*.docx
+
+Docs/
+Scripts/
